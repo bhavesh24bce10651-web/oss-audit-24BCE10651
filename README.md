@@ -1,7 +1,7 @@
-Open Source Audit Project – 24BCE10793
-Name: Jatin Bhandari
-Roll No: 24BCE10793
-GitHub: jatin170506
+Open Source Audit Project – 24BCE10651
+Name: Bhavesh Yadav
+Roll No: 24BCE10651
+GitHub: bhavesh24bce10651-web
 Project: Open Source Audit
 Overview
 This project includes 5 shell scripts to show off your Linux skills and your understanding of opensource software and how it works.
@@ -18,7 +18,7 @@ This script will read log files, count the number of keywords, and show recent l
 This script will generate a simple open-source message using user input.
 Run Commands
 git clone 
-cd oss-audit-24BCE10793
+cd oss-audit-24BCE10651
 chmod +x *.sh
 ./script1.sh
 ./script2.sh apache2
