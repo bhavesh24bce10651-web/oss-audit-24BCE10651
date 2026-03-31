@@ -17,7 +17,7 @@ This script will read log files, count the number of keywords, and show recent l
 5. Open Source Manifesto (script5.sh)
 This script will generate a simple open-source message using user input.
 Run Commands
-git clone 
+git clone https://github.com/bhavesh24bce10651-web/oss-audit-24BCE10651.git
 cd oss-audit-24BCE10651
 chmod +x *.sh
 ./script1.sh
